@@ -1,0 +1,43 @@
+**************************************************************************************
+* # Installation Raspberry pi 3
+**************************************************************************************
+Source
+
+1. ## IOT binary
+
+* iot_dbp (to manage database)
+* iot_zb  (to manage firmawre NXP JN5169)
+* iot_ci  (to manage control interface)
+
+2. ## MQTT
+
+* zbmqtt_ws.py (to manage mqtt protocol with websockets)
+* zbmqtt_ws_log.py (to manage mqtt protocol with websockets and logging csv)
+
+
+# Preliminary
+
+PYTHON
+
+package to install (pip3 install <package>)
+
+paho (version 1.4.0 and upper)
+pydispatcher (version 2.0.5 and upper)
+
+MQTT
+to install mosquitto with websockets
+
+
+[mosquitto_websocket](https://gist.github.com/smoofit/dafa493aec8d41ea057370dbfde3f3fc)
+
+
+
+
+
+
+
+
+
+
+
+
