@@ -6,7 +6,7 @@ Source
 1. ## IOT binary
 
 * iot_dbp (to manage database)
-* iot_zb  (to manage firmawre NXP JN5169)
+* iot_zb  (to manage firmware NXP JN5169)
 * iot_ci  (to manage control interface)
 
 2. ## MQTT
@@ -30,6 +30,10 @@ to install mosquitto with websockets
 
 [mosquitto_websocket](https://gist.github.com/smoofit/dafa493aec8d41ea057370dbfde3f3fc)
 
+
+FIRMWARE
+
+In linux, 
 
 
 
