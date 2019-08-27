@@ -3,13 +3,13 @@
 **************************************************************************************
 # Source
 
-1. ## ## IOT binary
+## 1. IOT binary
 
 * iot_dbp (to manage database)
 * iot_zb  (to manage firmware NXP JN5169)
 * iot_ci  (to manage control interface)
 
-2. ####  MQTT
+## 2. MQTT
 
 * zbmqtt_ws.py (to manage mqtt protocol with websockets)
 * zbmqtt_ws_log.py (to manage mqtt protocol with websockets and logging csv)
