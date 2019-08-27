@@ -22,7 +22,7 @@ PYTHON
 package to install (pip3 install <package>)
 
 paho (version 1.4.0 and upper)
-pydispatcher (version 2.0.5 and upper)
+,pydispatcher (version 2.0.5 and upper)
 
 MQTT
 to install mosquitto with websockets
@@ -33,7 +33,9 @@ to install mosquitto with websockets
 
 FIRMWARE
 
-In linux, 
+In linux, you can use the programmer stand alone from NXP
+
+[https://github.com/Jerome-PS/JennicModuleProgrammer/tree/master/Source](programmer_nxp)
 
 
 
