@@ -1,15 +1,15 @@
 **************************************************************************************
 * # Installation Raspberry pi 3
 **************************************************************************************
-Source
+# Source
 
-1. ## IOT binary
+1. ## ## IOT binary
 
 * iot_dbp (to manage database)
 * iot_zb  (to manage firmware NXP JN5169)
 * iot_ci  (to manage control interface)
 
-2. ## MQTT
+2. ####  MQTT
 
 * zbmqtt_ws.py (to manage mqtt protocol with websockets)
 * zbmqtt_ws_log.py (to manage mqtt protocol with websockets and logging csv)
@@ -31,12 +31,22 @@ to install mosquitto with websockets
 [mosquitto_websocket](https://gist.github.com/smoofit/dafa493aec8d41ea057370dbfde3f3fc)
 
 
-FIRMWARE
+# FIRMWARE
 
 In linux, you can use the programmer stand alone from NXP
 
-
 [programmer_nxp](https://github.com/Jerome-PS/JennicModuleProgrammer/tree/master/Source)
+
+In Windows, you can use the programmer from beyond studio environnement
+
+# BOOT
+
+we can use two methods (rc.local or systemd)
+
+see script directory
+
+
+Configuration adresse IP Broker
 
 
 
