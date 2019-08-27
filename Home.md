@@ -35,7 +35,8 @@ FIRMWARE
 
 In linux, you can use the programmer stand alone from NXP
 
-[https://github.com/Jerome-PS/JennicModuleProgrammer/tree/master/Source](programmer_nxp)
+
+[programmer_nxp](https://github.com/Jerome-PS/JennicModuleProgrammer/tree/master/Source)
 
 
 
