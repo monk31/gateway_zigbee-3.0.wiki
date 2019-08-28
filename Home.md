@@ -46,7 +46,7 @@ we can use two methods (rc.local or systemd)
 see script directory
 
 
-Configuration adresse IP Broker
+
 
 
 
