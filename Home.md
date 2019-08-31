@@ -11,8 +11,8 @@
 
 ## 2. MQTT
 
-* zbmqtt_ws.py (to manage mqtt protocol with websockets)
-* zbmqtt_ws_log.py (to manage mqtt protocol with websockets and logging csv)
+* zbmqtt.py (to manage mqtt protocol with websockets)
+* zbmqtt_log.py (to manage mqtt protocol with websockets and logging csv)
 
 
 # Preliminary
