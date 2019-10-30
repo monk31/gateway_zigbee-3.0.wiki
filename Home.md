@@ -44,7 +44,7 @@ In Windows, you can use the programmer from beyond studio environnement
 we can use two methods (rc.local or systemd)
 
 see script directory
-
+copy rc.local in /etc
 
 # INSTALLATION
 
