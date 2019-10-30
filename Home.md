@@ -46,6 +46,14 @@ we can use two methods (rc.local or systemd)
 see script directory
 
 
+# INSTALLATION
+
+copy binary iot_ci,iot_dbp,iot_ci in /usr/local/bin
+copy zbmqtt.py in /usr/local/bin
+
+create a directory "iot" in /usr/share
+do chmod 777
+
 
 
 
