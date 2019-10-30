@@ -9,4 +9,4 @@ set : ps -edf | grep iot
 
 set ps -edf | grep python
 
-process zbmqtt_ws.py must be in the list ofprocess
+process zbmqtt.py must be in the list ofprocess
