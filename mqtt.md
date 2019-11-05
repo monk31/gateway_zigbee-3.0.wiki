@@ -22,9 +22,9 @@ cmd/reset/0         : to reset the zcb
 
 cmd/reset/1         : to erase the database and factory reset
 
-ctrl/plug/<<id>>     : to active smart plug
+ctrl/plug/id     : to active smart plug (id see definition)
 
-ctrl/lmp/"id"      : to switch on light
+ctrl/lmp/id      : to switch on light (id see definition)
 
 cmd/device         : to request the list of device in the network
 
@@ -32,14 +32,14 @@ cmd/device         : to request the list of device in the network
 
 to subscribe  a topic from Gateway to smartphone , the writing rule is 
 
-sensor/state/<id>  : to read feedback state of device (lamp or plug)
+sensor/state/id  : to read feedback state of device (lamp or plug) (id see definition)
 
-sensor/power/<id>  : to read power measurement from smart plug 
+sensor/power/id  : to read power measurement from smart plug (id see definition)
 CAUTION : the value is limited to 200 W (TODO in future version)
 
-sensor/tmp/<id>    : to read temperature from sensor
+sensor/tmp/id    : to read temperature from sensor (id see definition)
 
-sensor/hum/<id>   : to read humidity from sensor
+sensor/hum/id   : to read humidity from sensor (id see definition)
 
 
 
