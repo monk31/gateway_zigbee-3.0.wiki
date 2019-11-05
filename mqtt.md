@@ -3,8 +3,8 @@
 
 In configuration IOT/ON OFF
 select broker parameter 
-       Host          : adress broker 
-       port          : 1883
+Host          : adress broker
+port          : 1883
 
 ## Publish
 
