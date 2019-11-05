@@ -22,9 +22,9 @@ cmd/reset/0         : to reset the zcb
 
 cmd/reset/1         : to erase the database and factory reset
 
-ctrl/plug/<id>     : to active smart plug
+ctrl/plug/<<id>>     : to active smart plug
 
-ctrl/lmp/<id>      : to switch on light
+ctrl/lmp/"id"      : to switch on light
 
 cmd/device         : to request the list of device in the network
 
