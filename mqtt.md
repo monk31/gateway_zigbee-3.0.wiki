@@ -10,7 +10,7 @@ port          : 1883
 
 to publish a topic from smartphone to Gateway, the first string must be "cmd" or "ctrl" 
 
-cmd/permit/         : to permit join the network , during 180 s you can appairing your device
+cmd/permit/23        : to permit join the network , during 180 s you can appairing your device
 
                       smart plug Xiaomi : press 5 s  , a  light blue indicate the result
                       temperature       : press 5 s  , the light blue must blinking
