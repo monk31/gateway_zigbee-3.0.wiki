@@ -16,6 +16,8 @@ cmd/permit/         : to permit join the network , during 180 s you can appairin
                       temperature       : press 5 s  , the light blue must blinking
                       lamp              : use a switch off light link to appair your lamp
 
+when the device join the network, it contains a "id" whose the number depend of the order which the device is appear
+
 cmd/reset/0         : to reset the zcb 
 
 cmd/reset/1         : to erase the database and factory reset
@@ -25,7 +27,6 @@ ctrl/plug/<id>     : to active smart plug
 ctrl/lmp/<id>      : to switch on light
 
 cmd/device         : to request the list of device in the network
-
 
 ## Subscribe
 
