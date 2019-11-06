@@ -53,6 +53,7 @@ copy binary iot_ci,iot_dbp,iot_ci in /usr/local/bin
 copy zbmqtt_log.py in /home/pi/Documents
 
 create a directory "iot" in /usr/share
+
 do chmod 777
 
 
