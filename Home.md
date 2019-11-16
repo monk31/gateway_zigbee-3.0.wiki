@@ -22,7 +22,8 @@ PYTHON
 package to install (pip3 install <package>)
 
 paho (version 1.4.0 and upper)
-,pydispatcher (version 2.0.5 and upper)
+pydispatcher (version 2.0.5 and upper)
+psutil (version 5.6.3 and upper)
 
 MQTT
 to install mosquitto with websockets
