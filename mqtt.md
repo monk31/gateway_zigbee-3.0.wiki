@@ -14,7 +14,7 @@ cmd/permit/23        : to permit join the network , during 180 s you can appairi
 
                       smart plug Xiaomi : press 5 s  , a  light blue indicate the appairing of the smart plug
                       temperature       : press 5 s  , the light blue must blinking when a temperature object is appairing
-                      lamp              : use a switch off light link to appair your lamp
+                      lamp              : use a switch off light link to appair your lamp. Use the tools from NXP for this setting
 
 when the device join the network, it contains a "id" whose the number depend of the order which the device is appear
 
