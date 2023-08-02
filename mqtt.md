@@ -12,8 +12,8 @@ to publish a topic from smartphone to Gateway, the first string must be "cmd" or
 
 cmd/permit/23        : to permit join the network , during 180 s you can appairing your device
 
-                      smart plug Xiaomi : press 5 s  , a  light blue indicate the result
-                      temperature       : press 5 s  , the light blue must blinking
+                      smart plug Xiaomi : press 5 s  , a  light blue indicate the appairing of the smart plug
+                      temperature       : press 5 s  , the light blue must blinking when a temperature object is appairing
                       lamp              : use a switch off light link to appair your lamp
 
 when the device join the network, it contains a "id" whose the number depend of the order which the device is appear
