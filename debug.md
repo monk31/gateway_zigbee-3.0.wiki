@@ -11,3 +11,7 @@ launch process python zbmqtt_log.py manually to see logging (python3 zbmqtt_log.
 To debug firmware NXP control bridge
 
 modify Makefile to use UART1
+
+# Define which UART to use for HW debug
+# DEBUG_PORT ?= UART1
+# DEBUG_MODE ?= SWD
