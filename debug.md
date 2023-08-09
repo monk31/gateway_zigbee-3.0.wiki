@@ -12,6 +12,6 @@ To debug firmware NXP control bridge
 
 modify Makefile to use UART1
 
-# Define which UART to use for HW debug
-# DEBUG_PORT ?= UART1
-# DEBUG_MODE ?= SWD
+Define which UART to use for HW debug
+DEBUG_PORT ?= UART1
+DEBUG_MODE ?= SWD
